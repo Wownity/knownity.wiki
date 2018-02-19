@@ -12,7 +12,7 @@ Elements which are less then 23 bytes are packed into storage as best as they fi
 struct User {
     uint40 time; // cast to 5 bytes - packed with user
     address user; // 20 bytes - packed with time
-    address myAddress; 20 bytes - unpacked, one slot
+    address myAddress; // 20 bytes - unpacked, one slot
     address owner; // 20 bytes - unpacked, one slot
 
     // Strings are 32byte minimum to store length
