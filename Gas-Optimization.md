@@ -5,7 +5,7 @@ To minimalizes gas usage on the public Ethereum network we will try to use as mu
 ## Structs
 
 Structs can be used to store data more efficient then when storing them separately.
-Elements which are less then 23 bytes are packed into storage as best as they fit. Packed meaning that the data type is stored with the element itself. Every element will at least take up one slot.
+Elements which are less then 32 bytes are packed into storage as best as they fit. Packed meaning that the data type is stored with the element itself. Every element will at least take up one slot.
 
 ```solidity
 // 6 elements packed into 5 32 byte slots
