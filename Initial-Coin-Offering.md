@@ -1,5 +1,5 @@
 TODO:
-* Find and rate exchanges
+* Find and rate exchanges based on ease of accessibility
 * Coinmarketcap listing
 * Etherscan listing
 * Setup Medium blog
